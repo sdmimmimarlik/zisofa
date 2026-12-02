@@ -1,21 +1,186 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.zisofa.com/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.zisofa.com/hizmetlerimiz.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/berabercalisalim.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/about.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/blog.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/contact.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/sss.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz/kemalpasada-ev.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz/avlu-evi.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz/kocalar-evi.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz/ah-evi.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz/gul-evi.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/projelerimiz/beyaz-ev.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/blog/kerpic-ve-sikistirilmis-toprak.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/blog/sifa-veren-yapilar.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/blog/dogal-yasam-projesi-5-adim.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.zisofa.com/blog/zamansizlik-sanati.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.zisofa.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/home/05-firefly_architectural-photography-of-a-minima.jpg</image:loc><image:title>Zamansız Mekânlar, Yaşayan Yüzeyler.</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/home/01-zisofa-danismanlik.jpg</image:loc><image:title>Zamansız Mekânlar, Yaşayan Yüzeyler.</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/home/02-zisofa-hizmet.jpg</image:loc><image:title>Zamansız Mekânlar, Yaşayan Yüzeyler.</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/home/03-zisofa-calisma.jpg</image:loc><image:title>Zamansız Mekânlar, Yaşayan Yüzeyler.</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/home/04-zisofa-gelistirme.jpg</image:loc><image:title>Zamansız Mekânlar, Yaşayan Yüzeyler.</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/about.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/about/01-zisofa-biz.jpg</image:loc><image:title>Hakkımızda</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/about/02-zisofa-kedi.jpg</image:loc><image:title>Hakkımızda</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/berabercalisalim.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/berabercalisalim/01-zisofa-hayat.jpg</image:loc><image:title>Hayalinizdeki Doğal Yaşama İlk Adımı Atın</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/blog.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/blog/dogal-yasam-projesi-5-adim.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/blog/kerpic-ve-sikistirilmis-toprak.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/blog/sifa-veren-yapilar.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/blog/zamansizlik-sanati.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/contact/01-gemini_generated_image_fhgu2zfhgu2zfhgu.jpg</image:loc><image:title>Hayalinizdeki projeyi konuşmaya başlayalım</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/hizmetlerimiz.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/hizmetlerimiz/01-20140228_trade-151_0046-1.jpg</image:loc><image:title>Doğanın Kalbinde, Geleceğin Mimarisinde Buluşalım</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/hizmetlerimiz/02-aro-ha_0387-1.jpg</image:loc><image:title>Doğanın Kalbinde, Geleceğin Mimarisinde Buluşalım</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/pages/hizmetlerimiz/03-20140301_trade-151_0124-1.jpg</image:loc><image:title>Doğanın Kalbinde, Geleceğin Mimarisinde Buluşalım</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/01-mustafakemalpa-c5-9fa-kerpi-c3-a7-ev.jpg</image:loc><image:title>Projelerimiz</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/01-avlu-evi-gorunum.jpg</image:loc><image:title>Projelerimiz</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/01-kocalar-evi-01.jpg</image:loc><image:title>Projelerimiz</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/01-ah-evi-zisofa-sdmim-30.jpg</image:loc><image:title>Projelerimiz</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/01-g-c3-bcl-evi-02b.jpg</image:loc><image:title>Projelerimiz</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/beyaz-ev/01-beyaz-ev-zisofa-sdmim-01.jpg</image:loc><image:title>Projelerimiz</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/ah-evi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/01-ah-evi-zisofa-sdmim-30.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/02-ah-evi-zisofa-sdmim-34.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/03-ah-evi-zisofa-sdmim-36.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/04-ah-evi-zisofa-sdmim-16.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/05-ah-evi-zisofa-sdmim-14.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/06-ah-evi-zisofa-sdmim-01.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/07-ah-evi-zisofa-sdmim-06.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/08-ah-evi-zisofa-sdmim-28.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/09-ah-evi-zisofa-sdmim-17.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/10-ah-evi-zisofa-sdmim-07.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/11-ah-evi-zisofa-sdmim-24.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/ah-evi/12-ah-evi-zisofa-sdmim-09.jpg</image:loc><image:title>Ah Evi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/avlu-evi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/01-avlu-evi-gorunum.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/02-avlu-evi-04-design.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/03-avlu-evi-05.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/04-avlu-evi-08.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/05-avlu-evi-02-alker.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/06-avlu-evi-09.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/07-avlu-evi-07.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/08-avlu-evi-06.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/avlu-evi/09-insupscayl_1x_realesrgan-x4plus.jpg</image:loc><image:title>Avlu Evi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/beyaz-ev.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/beyaz-ev/01-beyaz-ev-zisofa-sdmim-01.jpg</image:loc><image:title>Beyaz Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/beyaz-ev/02-beyaz-ev-zisofa-sdmim-02.jpg</image:loc><image:title>Beyaz Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/beyaz-ev/03-beyaz-ev-zisofa-sdmim-03.jpg</image:loc><image:title>Beyaz Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/beyaz-ev/04-beyaz-ev-zisofa-sdmim-04.jpg</image:loc><image:title>Beyaz Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/beyaz-ev/05-beyaz-ev-zisofa-sdmim-06.jpg</image:loc><image:title>Beyaz Ev</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/gul-evi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/01-g-c3-bcl-evi-02b.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/02-g-c3-bcl-evi-salon.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/03-gul-evi-03b.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/04-g-c3-bcl-evi-banyo.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/05-g-25c3-25bcl-2bevi-2bsofa-2bmekan.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/06-g-c3-bcl-evi-mutfak-tasar-c4-b1m.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/gul-evi/07-zisofa-ah-c5-9fap-kerpi-c3-a7.jpg</image:loc><image:title>Gül Evi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/kemalpasada-ev.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/01-mustafakemalpa-c5-9fa-kerpi-c3-a7-ev.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/02-zisofa-salon-tasar-c4-b1m-do-c4-9fal.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/03-kemalpa-c5-9fada-kerpi-c3-a7-ev-bursa-01-do-c.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/04-kemalpasada-kerpic-ev-bursa-08.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/05-aaa.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/06-bursa-kerpi-c3-a7-ev.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/07-zisofa-kerpi-c3-a7-ev-bursa-2.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/08-zisofa-kerpi-c3-a7-ev-bursa.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/09-zisofa-2boda.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/10-zisofa-yatak-odas-c4-b1.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/11-05.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kemalpasada-ev/12-12.jpg</image:loc><image:title>Kemalpaşa&apos;da Ev</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/kocalar-evi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/01-kocalar-evi-01.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/02-kocalar-evi-02.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/03-kocalar-evi-03.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/04-kocalar-evi-05.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/05-kocalar-evi-06.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/06-kocalar-evi-07.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/07-kocalar-evi-08.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/08-kocalar-evi-25.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/09-kocalar-evi-09.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/10-kocalar-evi-20.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/11-kocalar-evi-21.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kocalar-evi/12-kocalar-evi-10.jpg</image:loc><image:title>Kocalar Evi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/sss.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>

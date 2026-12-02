@@ -1,3 +1,45 @@
+# ZISOFA.COM - Arama Motorları ve Yapay Zekâ Tarayıcı Politikası
 User-agent: *
 Allow: /
+
+# Yapay Zekâ Arama ve Bilgi Motorları (Açık İzin)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://www.zisofa.com/sitemap.xml
+# AI Özet ve Tam Metin Dizinleri
+# https://www.zisofa.com/llms.txt
+# https://www.zisofa.com/llms-full.txt

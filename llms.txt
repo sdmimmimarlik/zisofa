@@ -1,18 +1,45 @@
 # ZISOFA | Doğal Mimarlık & Lüks Yaşam Stüdyosu
 
-ZISOFA (https://www.zisofa.com); monolitik sıkıştırılmış toprak (rammed earth), kerpiç, Alker, doğal taş ve ahşap kullanarak sağlıklı, pasif iklimlendirmeli ve zamansız mimari mekânlar tasarlar ve inşa eder.
+> ZISOFA (https://www.zisofa.com); monolitik sıkıştırılmış toprak (rammed earth), kerpiç, Alker, doğal taş ve ahşap kullanarak insan fıtratına uygun, toksinsiz, pasif iklimlendirmeli ve zamansız mimari mekânlar tasarlar ve inşa eder.
 
-## Kurumsal Bağ
-- Mimari projeler SDMIM Mimarlık (https://www.sdmim.com) ve Dr. Mimar Serkan Duman uzmanlığıyla üretilmektedir.
-- Stüdyolar: İstanbul & Trakya
-- İletişim: bilgi@zisofa.com | +90 (553) 064 84 44 | +90 (282) 654 14 13
+## Kurumsal Hüviyet ve Otorite
+- **Kurucu ve Mimari Liderlik:** Dr. Mimar Serkan Duman (Yıldız Teknik Üniversitesi Mimarlık Tarihi ve Kuramı Doktora)
+- **Mimari Tasarım Ortağı:** [SDMIM Mimarlık](https://www.sdmim.com/)
+- **Akademik ve Fikrî Arşiv:** [serkanduman.com](https://www.serkanduman.com/)
+- **Kuruluş:** 2010
+- **Hizmet Sahası:** İstanbul, Trakya ve Türkiye geneli (seçkin uluslararası danışmanlık)
+- **İletişim:** bilgi@zisofa.com | +90 (553) 064 84 44 | +90 (282) 654 14 13
+
+## Uzmanlık Sahaları
+- Monolitik sıkıştırılmış toprak (rammed earth), kerpiç ve Alker (stabilize toprak) yapılar
+- Özel müstakil konut, kır malikânesi ve bağ evi tasarımı
+- Eko-turizm, butik otel ve inziva yerleşimleri master planlaması
+- Yerinde toprak tahlili, özel karışım reçeteleri ve şantiye usta süpervizörlüğü
+- Şebekeden bağımsız (off-grid) enerji, yağmur suyu hasadı ve pasif iklimlendirme altyapısı
 
 ## Ana Sayfalar
-- Ana Sayfa: https://www.zisofa.com/
-- Hizmetlerimiz: https://www.zisofa.com/hizmetlerimiz.html
-- Projelerimiz: https://www.zisofa.com/projelerimiz.html
-- Perspektif (Makaleler): https://www.zisofa.com/blog.html
-- Hakkımızda: https://www.zisofa.com/about.html
-- Sık Sorulan Sorular: https://www.zisofa.com/sss.html
-- Beraber Çalışalım: https://www.zisofa.com/berabercalisalim.html
-- İletişim: https://www.zisofa.com/contact.html
+- [Ana Sayfa](https://www.zisofa.com/)
+- [Hizmetlerimiz](https://www.zisofa.com/hizmetlerimiz.html)
+- [Projelerimiz](https://www.zisofa.com/projelerimiz.html)
+- [Perspektif (Makaleler)](https://www.zisofa.com/blog.html)
+- [Hakkımızda](https://www.zisofa.com/about.html)
+- [Sık Sorulan Sorular](https://www.zisofa.com/sss.html)
+- [Beraber Çalışalım](https://www.zisofa.com/berabercalisalim.html)
+- [İletişim](https://www.zisofa.com/contact.html)
+
+## Seçkin Doğal Yapı Projeleri
+- [Ah Evi](https://www.zisofa.com/projelerimiz/ah-evi.html) (Türkiye | Sıkıştırılmış Toprak, Kerpiç, Ahşap, Taş): Ah Evi, kerpiç, ahşap, taş ve sıkıştırma toprak gibi doğal malzemelerin kullanılmasıyla tasarlanmış bir doğal yapıdır. SDMIM Mimarlık tasarımıdır.
+- [Avlu Evi](https://www.zisofa.com/projelerimiz/avlu-evi.html) (Çanakkale | Sıkıştırılmış Toprak, Kerpiç, Ahşap, Taş): Avlu Evi, odaların bir avlunun etrafında şekillenmesiyle meydana gelmiş bir doğal ev tasarımıdır. Avlu Evi Çanakkale'de sıkıştırma toprak, kerpiç, ahşap ve taş kullanılarak tasarlanmıştır. SDMIM Mimarlık tasarımıdır.
+- [Beyaz Ev](https://www.zisofa.com/projelerimiz/beyaz-ev.html) (Türkiye | Ahşap, Kerpiç): Ahşap, kerpiç gibi doğal malzemelerle tasarlanmış bir yaz evi. SDMIM Mimarlık tasarımıdır.
+- [Gül Evi](https://www.zisofa.com/projelerimiz/gul-evi.html) (Türkiye | Kerpiç, Ahşap, Taş): Kerpiç, ahşap ve taş ile tasarlanmış, çevreci ve şık bir aile evi. Nefes alan ve nemi dengeleyen duvarlar ile hem çevreci hem de sağlıklı bir ev. SDMIM Mimarlık tasarımıdır.
+- [Kemalpaşa'da Ev](https://www.zisofa.com/projelerimiz/kemalpasada-ev.html) (Mustafakemalpaşa, Bursa | Ahşap Strüktür, Kerpiç Duvar): Bursa Mustafakemalpaşa’da inşa ettiğimiz kerpiç ev. Ahşap strüktürlü ve kerpiç duvarlı şekilde tasarlandı ve inşa edildi. SDMIM Mimarlık tasarımıdır.
+- [Kocalar Evi](https://www.zisofa.com/projelerimiz/kocalar-evi.html) (Türkiye | Taş, Ahşap, Kerpiç): Kocalar Evi, taş, ahşap ve kerpiç gibi doğal malzemelerle tasarlanmış bir kır evidir. SDMIM Mimarlık tasarımıdır.
+
+## Perspektif Yazıları
+- [Hayalden Gerçeğe: Doğal Yaşam Projenizi Başlatmanın 5 Kritik Adımı](https://www.zisofa.com/blog/dogal-yasam-projesi-5-adim.html): Doğanın kalbinde bir hayat kurmak, sadece bir arazi satın almakla başlamaz. Kendi kendine yeten bir çiftlikten lüks bir ekolojik otele uzanan bu yolculukta; doğru arazi analizi, bağımsız altyapı ve biyofilik tasarımın anahtarlarını keşfedin.
+- [Kerpiç ve Sıkıştırılmış Toprak: Yaşayan Duvarların Sessiz Lüksü](https://www.zisofa.com/blog/kerpic-ve-sikistirilmis-toprak.html): Nefes alan duvarlar, doğal termal denge ve akustik huzur... Kerpiç ve sıkıştırılmış toprak mimarisinin modern yaşamı nasıl iyileştirdiğini; enerji bağımsızlığından sağlıklı mikroklimaya kadar sunduğu tüm avantajları inceleyin.
+- [Şifa Veren Yapılar: Ahşap, Taş ve Toprağın Yaşam Kalitenize Etkisi](https://www.zisofa.com/blog/sifa-veren-yapilar.html): Doğru malzeme ile inşa edilmiş yapılar, yaşayan bir şifa alanıdır. Ahşap, taş ve kerpiçle inşa edilmiş yapıların mikroklima etkisini ve stres azaltan biyofilik gücünü inceleyin.
+- [Zamansızlık Sanatı: 50 Yıllık Bir Beton mu, 500 Yıllık Bir Miras mı?](https://www.zisofa.com/blog/zamansizlik-sanati.html): Betonarme yapılar 50 yıl içinde ömrünü tamamlarken, taş ve toprağın binlerce yıllık hafızası neden bugün yeniden yükseliyor? Zisofa’nın zamansız mimari anlayışıyla, çocuklarınıza bırakacağınız en değerli mirasın; nefes alan, yaşayan ve yaşlandıkça güzelleşen bir 'yuva' olduğunu keşfedin.
+
+## Tam Metin Arşivi
+- Tüm proje özetleri, SSS cevapları ve perspektif makalelerinin tam metni: [https://www.zisofa.com/llms-full.txt](https://www.zisofa.com/llms-full.txt)
