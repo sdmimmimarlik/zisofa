@@ -117,9 +117,9 @@ document.addEventListener('DOMContentLoaded', function () {
       var statusEl = form.querySelector('.form-status');
       if (statusEl) {
         statusEl.style.display = 'block';
-        statusEl.innerHTML = 'Talebiniz hazırlanıyor... E-posta uygulamanız açılmazsa doğrudan <a href="mailto:zisofa@gmail.com" style="text-decoration:underline;font-weight:700;">zisofa@gmail.com</a> veya <a href="https://wa.me/905530648444?text=' + encodeURIComponent(body) + '" target="_blank" style="text-decoration:underline;font-weight:700;">WhatsApp (+90 553 064 84 44)</a> üzerinden iletebilirsiniz.';
+        statusEl.innerHTML = 'Talebiniz hazırlanıyor... E-posta uygulamanız açılmazsa doğrudan <a href="mailto:bilgi@zisofa.com" style="text-decoration:underline;font-weight:700;">bilgi@zisofa.com</a> veya <a href="https://wa.me/905530648444?text=' + encodeURIComponent(body) + '" target="_blank" style="text-decoration:underline;font-weight:700;">WhatsApp (+90 553 064 84 44)</a> üzerinden iletebilirsiniz.';
       }
-      window.location.href = 'mailto:zisofa@gmail.com?subject=' + encodeURIComponent('ZISOFA | ' + subject) + '&body=' + encodeURIComponent(body);
+      window.location.href = 'mailto:bilgi@zisofa.com?subject=' + encodeURIComponent('ZISOFA | ' + subject) + '&body=' + encodeURIComponent(body);
     });
   });
 });
