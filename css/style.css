@@ -806,3 +806,82 @@ h1, h2, h3, h4 {
   text-underline-offset: 3px;
   font-weight: 500;
 }
+
+/* Language Switcher */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background-color: var(--surface-white);
+  margin-left: 8px;
+}
+
+.lang-switch a {
+  padding: 2px 6px;
+  border-radius: 999px;
+  color: var(--ink-muted);
+}
+
+.lang-switch a::after {
+  display: none !important;
+}
+
+.lang-switch a:hover {
+  color: var(--ink-forest);
+}
+
+.lang-switch a.lang-active {
+  background-color: var(--ink-forest);
+  color: var(--bg-cream);
+}
+
+/* Arabic RTL Support */
+[dir="rtl"] {
+  --font-serif: 'Amiri', Georgia, serif;
+  --font-sans: 'Tajawal', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[dir="rtl"] body {
+  line-height: 1.85;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4 {
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+[dir="rtl"] .section-eyebrow {
+  letter-spacing: 0.04em;
+}
+
+[dir="rtl"] .lang-switch {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+[dir="rtl"] .author-box {
+  border-left: 1px solid var(--border-subtle);
+  border-right: 3px solid var(--ink-forest);
+}
+
+[dir="rtl"] .faq-question {
+  text-align: right;
+}
+
+[dir="rtl"] .prose ul {
+  margin: 14px 22px 22px 0;
+}
+
+[dir="rtl"] blockquote {
+  border-left: none !important;
+  border-right: 4px solid var(--ink-forest);
+}

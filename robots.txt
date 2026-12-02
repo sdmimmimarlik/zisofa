@@ -2,7 +2,6 @@
 User-agent: *
 Allow: /
 
-# Yapay Zekâ Arama ve Bilgi Motorları (Açık İzin)
 User-agent: GPTBot
 Allow: /
 
@@ -40,6 +39,5 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://www.zisofa.com/sitemap.xml
-# AI Özet ve Tam Metin Dizinleri
 # https://www.zisofa.com/llms.txt
 # https://www.zisofa.com/llms-full.txt

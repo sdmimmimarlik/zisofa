@@ -1,31 +1,28 @@
-# ZISOFA | Doğal Mimarlık & Lüks Yaşam Stüdyosu
+# ZISOFA | Doğal Mimarlık & Lüks Yaşam Stüdyosu (TR / EN / AR)
 
 > ZISOFA (https://www.zisofa.com); monolitik sıkıştırılmış toprak (rammed earth), kerpiç, Alker, doğal taş ve ahşap kullanarak insan fıtratına uygun, toksinsiz, pasif iklimlendirmeli ve zamansız mimari mekânlar tasarlar ve inşa eder.
 
+## Languages / Diller / اللغات
+- **Türkçe (TR):** https://www.zisofa.com/
+- **English (EN):** https://www.zisofa.com/en/
+- **العربية (AR):** https://www.zisofa.com/ar/
+
 ## Kurumsal Hüviyet ve Otorite
 - **Kurucu ve Mimari Liderlik:** Dr. Mimar Serkan Duman (Yıldız Teknik Üniversitesi Mimarlık Tarihi ve Kuramı Doktora)
-- **Mimari Tasarım Ortağı:** [SDMIM Mimarlık](https://www.sdmim.com/)
+- **Mimari Tasarım Ortağı:** [SDMIM Mimarlık](https://www.sdmim.com/) (EN: https://www.sdmim.com/en.html | AR: https://www.sdmim.com/ar.html)
 - **Akademik ve Fikrî Arşiv:** [serkanduman.com](https://www.serkanduman.com/)
-- **Kuruluş:** 2010
-- **Hizmet Sahası:** İstanbul, Trakya ve Türkiye geneli (seçkin uluslararası danışmanlık)
+- **Kuruluş:** 2010 | **Hizmet Sahası:** İstanbul, Trakya, Türkiye ve uluslararası danışmanlık
 - **İletişim:** bilgi@zisofa.com | +90 (553) 064 84 44 | +90 (282) 654 14 13
 
-## Uzmanlık Sahaları
-- Monolitik sıkıştırılmış toprak (rammed earth), kerpiç ve Alker (stabilize toprak) yapılar
-- Özel müstakil konut, kır malikânesi ve bağ evi tasarımı
-- Eko-turizm, butik otel ve inziva yerleşimleri master planlaması
-- Yerinde toprak tahlili, özel karışım reçeteleri ve şantiye usta süpervizörlüğü
-- Şebekeden bağımsız (off-grid) enerji, yağmur suyu hasadı ve pasif iklimlendirme altyapısı
-
-## Ana Sayfalar
-- [Ana Sayfa](https://www.zisofa.com/)
-- [Hizmetlerimiz](https://www.zisofa.com/hizmetlerimiz.html)
-- [Projelerimiz](https://www.zisofa.com/projelerimiz.html)
-- [Perspektif (Makaleler)](https://www.zisofa.com/blog.html)
-- [Hakkımızda](https://www.zisofa.com/about.html)
-- [Sık Sorulan Sorular](https://www.zisofa.com/sss.html)
-- [Beraber Çalışalım](https://www.zisofa.com/berabercalisalim.html)
-- [İletişim](https://www.zisofa.com/contact.html)
+## Ana Sayfalar (TR / EN / AR)
+- Ana Sayfa: https://www.zisofa.com/ | https://www.zisofa.com/en/ | https://www.zisofa.com/ar/
+- Hizmetler: https://www.zisofa.com/hizmetlerimiz.html | https://www.zisofa.com/en/services.html | https://www.zisofa.com/ar/services.html
+- Projeler: https://www.zisofa.com/projelerimiz.html | https://www.zisofa.com/en/projects.html | https://www.zisofa.com/ar/projects.html
+- Perspektif: https://www.zisofa.com/blog.html | https://www.zisofa.com/en/blog.html | https://www.zisofa.com/ar/blog.html
+- Hakkımızda: https://www.zisofa.com/about.html | https://www.zisofa.com/en/about.html | https://www.zisofa.com/ar/about.html
+- SSS: https://www.zisofa.com/sss.html | https://www.zisofa.com/en/faq.html | https://www.zisofa.com/ar/faq.html
+- Beraber Çalışalım: https://www.zisofa.com/berabercalisalim.html | https://www.zisofa.com/en/work-with-us.html | https://www.zisofa.com/ar/work-with-us.html
+- İletişim: https://www.zisofa.com/contact.html | https://www.zisofa.com/en/contact.html | https://www.zisofa.com/ar/contact.html
 
 ## Seçkin Doğal Yapı Projeleri
 - [Ah Evi](https://www.zisofa.com/projelerimiz/ah-evi.html) (Türkiye | Sıkıştırılmış Toprak, Kerpiç, Ahşap, Taş): Ah Evi, kerpiç, ahşap, taş ve sıkıştırma toprak gibi doğal malzemelerin kullanılmasıyla tasarlanmış bir doğal yapıdır. SDMIM Mimarlık tasarımıdır.
@@ -42,4 +39,4 @@
 - [Zamansızlık Sanatı: 50 Yıllık Bir Beton mu, 500 Yıllık Bir Miras mı?](https://www.zisofa.com/blog/zamansizlik-sanati.html): Betonarme yapılar 50 yıl içinde ömrünü tamamlarken, taş ve toprağın binlerce yıllık hafızası neden bugün yeniden yükseliyor? Zisofa’nın zamansız mimari anlayışıyla, çocuklarınıza bırakacağınız en değerli mirasın; nefes alan, yaşayan ve yaşlandıkça güzelleşen bir 'yuva' olduğunu keşfedin.
 
 ## Tam Metin Arşivi
-- Tüm proje özetleri, SSS cevapları ve perspektif makalelerinin tam metni: [https://www.zisofa.com/llms-full.txt](https://www.zisofa.com/llms-full.txt)
+- [https://www.zisofa.com/llms-full.txt](https://www.zisofa.com/llms-full.txt)
