@@ -97,29 +97,101 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // 5. İletişim Formu (WhatsApp + E-posta Güvenli Yönlendirme)
+  // 5. İletişim Formu (FormSubmit AJAX -> sdmimmimarlik@gmail.com, Çok Dilli TR/EN/AR)
   var forms = document.querySelectorAll('.zisofa-contact-form');
   forms.forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      var htmlLang = (document.documentElement.lang || '').toLowerCase();
+      var path = window.location.pathname || '';
+      var lang = htmlLang.indexOf('ar') === 0 || path.indexOf('/ar/') !== -1 ? 'ar'
+               : (htmlLang.indexOf('en') === 0 || path.indexOf('/en/') !== -1 ? 'en' : 'tr');
+
+      var i18n = {
+        tr: {
+          kvkkAlert: 'Lütfen KVKK aydınlatma ve iletişim onay kutusunu işaretleyiniz.',
+          sending: 'Gönderiliyor...',
+          success: 'Talebiniz başarıyla iletildi. En kısa sürede sizinle irtibat kurulacaktır.',
+          fallback: 'Gönderim esnasında geçici bir aksaklık oluştu. Doğrudan <a href="mailto:bilgi@zisofa.com" style="text-decoration:underline;font-weight:700;">bilgi@zisofa.com</a> veya <a href="https://wa.me/905530648444" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">WhatsApp (+90 553 064 84 44)</a> üzerinden iletebilirsiniz.'
+        },
+        en: {
+          kvkkAlert: 'Please check the privacy and communication consent box before submitting.',
+          sending: 'Sending...',
+          success: 'Your inquiry has been received. Our studio will get in touch with you shortly.',
+          fallback: 'A temporary network issue occurred. You may reach us directly at <a href="mailto:bilgi@zisofa.com" style="text-decoration:underline;font-weight:700;">bilgi@zisofa.com</a> or via <a href="https://wa.me/905530648444" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">WhatsApp (+90 553 064 84 44)</a>.'
+        },
+        ar: {
+          kvkkAlert: 'يرجى تحديد مربع الموافقة على معالجة بيانات التواصل قبل الإرسال.',
+          sending: 'جارٍ الإرسال...',
+          success: 'تم استلام رسالتكم بنجاح. سيتواصل معكم فريقنا في أقرب وقت.',
+          fallback: 'حدث خلل مؤقت أثناء الإرسال. يمكنكم التواصل معنا مباشرة عبر <a href="mailto:bilgi@zisofa.com" style="text-decoration:underline;font-weight:700;">bilgi@zisofa.com</a> أو <a href="https://wa.me/905530648444" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">واتساب (+90 553 064 84 44)</a>.'
+        }
+      }[lang];
+
       var kvkk = form.querySelector('input[name="kvkk"]');
       if (kvkk && !kvkk.checked) {
-        alert('Lütfen KVKK aydınlatma ve iletişim onay kutusunu işaretleyiniz.');
+        alert(i18n.kvkkAlert);
         return;
       }
-      var name = (form.querySelector('[name="name"]') || {}).value || '';
-      var email = (form.querySelector('[name="email"]') || {}).value || '';
-      var phone = (form.querySelector('[name="phone"]') || {}).value || '';
-      var subject = (form.querySelector('[name="subject"]') || {}).value || 'ZISOFA Proje Talebi';
-      var message = (form.querySelector('[name="message"]') || {}).value || '';
 
-      var body = 'Ad Soyad: ' + name + '\nE-Posta: ' + email + '\nTelefon: ' + phone + '\nKonu: ' + subject + '\n\nMesaj:\n' + message;
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var origText = submitBtn ? submitBtn.innerText : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerText = i18n.sending;
+      }
+
       var statusEl = form.querySelector('.form-status');
       if (statusEl) {
         statusEl.style.display = 'block';
-        statusEl.innerHTML = 'Talebiniz hazırlanıyor... E-posta uygulamanız açılmazsa doğrudan <a href="mailto:bilgi@zisofa.com" style="text-decoration:underline;font-weight:700;">bilgi@zisofa.com</a> veya <a href="https://wa.me/905530648444?text=' + encodeURIComponent(body) + '" target="_blank" style="text-decoration:underline;font-weight:700;">WhatsApp (+90 553 064 84 44)</a> üzerinden iletebilirsiniz.';
+        statusEl.innerHTML = i18n.sending;
       }
-      window.location.href = 'mailto:bilgi@zisofa.com?subject=' + encodeURIComponent('ZISOFA | ' + subject) + '&body=' + encodeURIComponent(body);
+
+      var formData = new FormData(form);
+      if (!formData.has('_captcha')) formData.append('_captcha', 'false');
+      if (!formData.has('_template')) formData.append('_template', 'table');
+      if (!formData.has('_subject')) {
+        var subjField = form.querySelector('[name="subject"]');
+        var subjVal = subjField ? subjField.value : 'Web İletişim';
+        formData.append('_subject', 'ZISOFA (' + lang.toUpperCase() + ') | ' + subjVal);
+      }
+
+      fetch('https://formsubmit.co/ajax/sdmimmimarlik@gmail.com', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: formData
+      })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (data && (data.success === 'true' || data.success === true)) {
+          if (statusEl) {
+            statusEl.style.display = 'block';
+            statusEl.innerHTML = i18n.success;
+          } else {
+            alert(i18n.success);
+          }
+          form.reset();
+        } else {
+          throw new Error('FormSubmit rejected');
+        }
+      })
+      .catch(function () {
+        if (statusEl) {
+          statusEl.style.display = 'block';
+          statusEl.innerHTML = i18n.fallback;
+        } else {
+          alert(i18n.fallback.replace(/<[^>]+>/g, ''));
+        }
+      })
+      .finally(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerText = origText;
+        }
+      });
     });
   });
 });
