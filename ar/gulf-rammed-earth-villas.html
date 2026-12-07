@@ -35,67 +35,96 @@
     .gulf-cta-btn { display: inline-block; margin-top: 1rem; padding: 0.85rem 1.75rem; background: #fff; color: #212E21; text-decoration: none; font-weight: 700; border-radius: 4px; }
   </style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["Organization", "ArchitecturalFirm"],
-        "@id": "https://www.zisofa.com/#organization",
-        "name": "ZISOFA",
-        "url": "https://www.zisofa.com/ar/",
-        "telephone": "+90-553-064-84-44",
-        "email": "bilgi@zisofa.com",
-        "areaServed": [
-          {"@type":"Country","name":"Saudi Arabia"},
-          {"@type":"Country","name":"United Arab Emirates"},
-          {"@type":"Country","name":"Qatar"},
-          {"@type":"Country","name":"Kuwait"},
-          {"@type":"Country","name":"Oman"},
-          {"@type":"Country","name":"Jordan"},
-          {"@type":"Country","name":"Egypt"},
-          {"@type":"Country","name":"Türkiye"}
-        ],
-        "knowsAbout": [
-          "الطين المدكوك (Rammed Earth)",
-          "الطوب اللبن المعاصر (Adobe Brick)",
-          "العمارة الحجرية والخشبية الطبيعية (Natural Stone & Timber)",
-          "الأنظمة الإنشائية الهجينة (Hybrid Concrete, Timber Frame & Earth)",
-          "التصميم الداخلي الفطري الفاخر (Refined Natural & Biophilic Interiors)",
-          "العمارة السلمانية (Salmani Architecture)"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "هل يقتصر عمل ZISOFA على الطين المدكوك فقط أم يشمل الطوب اللبن والحجر والخشب والأنظمة الهجينة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "لا يقتصر عملنا على تقنية واحدة؛ بل نختار النظام الأمثل لكل أرض ومناخ وميزانية، ويشمل ذلك الطين المدكوك، والطوب اللبن المعاصر، والحجر الطبيعي، والهياكل الخشبية، إضافة إلى الأنظمة الإنشائية الهجينة التي تجمع بين الخرسانة المسلحة أو الهيكل الخشبي وبين جدران الطين والحجر."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل تقدمون خدمات التصميم الداخلي الفطري للفلل القائمة أو القيد الإنشاء في الخليج؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نعم، ننفذ التصميم الداخلي الفطري رفيع المستوى باستخدام اللياسة الطينية والجيرية الطبيعية، والأحجار المحلية، والخشب الطبيعي، والضوء الطبيعي، لتحويل حتى المباني الخرسانية القائمة في الرياض ودبي والدوحة إلى فضاءات صحية هادئة تتنفس."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "كيف تتحدد تكلفة بناء فيلا أو منتجع بالعمارة الطبيعية أو الهجينة في السعودية والإمارات؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "تتحدد التكلفة بناءً على نوع النظام الإنشائي المختار (طين مدكوك، طوب لبن، حجر، خشب، أو نظام هجين مع خرسانة/هيكل خشبي)، وتوافر المواد المحلية، ومستوى التصميم الداخلي والتشطيبات، وتُضبط بدقة منذ مرحلة دراسة الجدوى."
-            }
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.zisofa.com/#organization",
+      "name": "ZISOFA",
+      "url": "https://www.zisofa.com/ar/",
+      "email": "bilgi@zisofa.com",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Saudi Arabia"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        },
+        {
+          "@type": "Country",
+          "name": "Qatar"
+        },
+        {
+          "@type": "Country",
+          "name": "Kuwait"
+        },
+        {
+          "@type": "Country",
+          "name": "Oman"
+        },
+        {
+          "@type": "Country",
+          "name": "Jordan"
+        },
+        {
+          "@type": "Country",
+          "name": "Egypt"
+        },
+        {
+          "@type": "Country",
+          "name": "Türkiye"
+        }
+      ],
+      "knowsAbout": [
+        "الطين المدكوك (Rammed Earth)",
+        "الطوب اللبن المعاصر (Adobe Brick)",
+        "العمارة الحجرية والخشبية الطبيعية (Natural Stone & Timber)",
+        "الأنظمة الإنشائية الهجينة (Hybrid Concrete, Timber Frame & Earth)",
+        "التصميم الداخلي الفطري الفاخر (Refined Natural & Biophilic Interiors)",
+        "العمارة السلمانية (Salmani Architecture)"
+      ],
+      "parentOrganization": {
+        "@type": "ArchitecturalStudio",
+        "@id": "https://sdmim.com/#organization",
+        "name": "SDMIM Mimarlık",
+        "url": "https://sdmim.com/"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل يقتصر عمل ZISOFA على الطين المدكوك فقط أم يشمل الطوب اللبن والحجر والخشب والأنظمة الهجينة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا يقتصر عملنا على تقنية واحدة؛ بل نختار النظام الأمثل لكل أرض ومناخ وميزانية، ويشمل ذلك الطين المدكوك، والطوب اللبن المعاصر، والحجر الطبيعي، والهياكل الخشبية، إضافة إلى الأنظمة الإنشائية الهجينة التي تجمع بين الخرسانة المسلحة أو الهيكل الخشبي وبين جدران الطين والحجر."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تقدمون خدمات التصميم الداخلي الفطري للفلل القائمة أو القيد الإنشاء في الخليج؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، ننفذ التصميم الداخلي الفطري رفيع المستوى باستخدام اللياسة الطينية والجيرية الطبيعية، والأحجار المحلية، والخشب الطبيعي، والضوء الطبيعي، لتحويل حتى المباني الخرسانية القائمة في الرياض ودبي والدوحة إلى فضاءات صحية هادئة تتنفس."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف تتحدد تكلفة بناء فيلا أو منتجع بالعمارة الطبيعية أو الهجينة في السعودية والإمارات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تتحدد التكلفة بناءً على نوع النظام الإنشائي المختار (طين مدكوك، طوب لبن، حجر، خشب، أو نظام هجين مع خرسانة/هيكل خشبي)، وتوافر المواد المحلية، ومستوى التصميم الداخلي والتشطيبات، وتُضبط بدقة منذ مرحلة دراسة الجدوى."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7V6V3D7CHX"></script>
   <script>
