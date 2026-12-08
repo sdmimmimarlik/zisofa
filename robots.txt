@@ -1,5 +1,12 @@
-# ZISOFA.COM - Arama Motorları ve Yapay Zekâ Tarayıcı Politikası
+# ZISOFA (www.zisofa.com) - Arama Motorlari ve Yapay Zeka (GEO/AIO) Tarayici Politikasi
+# Managed by SEO-GEO Motor v1.1.0
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 User-agent: GPTBot
@@ -39,5 +46,5 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://www.zisofa.com/sitemap.xml
-# https://www.zisofa.com/llms.txt
-# https://www.zisofa.com/llms-full.txt
+# AI Knowledge Hub: https://www.zisofa.com/llms.txt
+# AI Full Archive: https://www.zisofa.com/llms-full.txt
