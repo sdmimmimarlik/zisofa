@@ -696,4 +696,49 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
+  <url>
+    <loc>https://www.zisofa.com/projelerimiz/kahvehane.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.zisofa.com/projelerimiz/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.zisofa.com/en/projects/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.zisofa.com/ar/projects/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zisofa.com/projelerimiz/kahvehane.html"/>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/01-kahvehane-01.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/02-kahvehane-02.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/03-kahvehane-03.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/04-kahvehane-04.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/05-kahvehane-05.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/06-kahvehane-06.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/07-kahvehane-07.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/08-kahvehane-08.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/09-kahvehane-09.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/10-kahvehane-10.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/11-kahvehane-11.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/12-kahvehane-12.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/13-kahvehane-13.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/14-kahvehane-14.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+    <image:image><image:loc>https://www.zisofa.com/images/projeler/kahvehane/15-kahvehane-15.jpg</image:loc><image:title>Kahvehane</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/en/projects/kahvehane.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.zisofa.com/projelerimiz/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.zisofa.com/en/projects/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.zisofa.com/ar/projects/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zisofa.com/projelerimiz/kahvehane.html"/>
+  </url>
+  <url>
+    <loc>https://www.zisofa.com/ar/projects/kahvehane.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.zisofa.com/projelerimiz/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.zisofa.com/en/projects/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.zisofa.com/ar/projects/kahvehane.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zisofa.com/projelerimiz/kahvehane.html"/>
+  </url>
 </urlset>
