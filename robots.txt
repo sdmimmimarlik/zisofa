@@ -1,49 +1,73 @@
-# ZISOFA (www.zisofa.com) - Arama Motorlari ve Yapay Zeka (GEO/AIO) Tarayici Politikasi
-# Managed by SEO-GEO Motor v1.1.0
+# ZISOFA (www.zisofa.com) - Arama Motorlari ve Telif / Yapay Zeka Resim Koruma Politikasi
+# Managed by Copyright & AI Shield Engine v1.0.0
+# Google / Bing SEO tam aciktir. Yapay zeka arama onerileri metin bazinda aciktir.
+# Proje resimleri ve 3B modeller yapay zeka egitimi, kazima ve olculendirme botlarina kapalidir.
+
 User-agent: *
 Allow: /
 
+# Arama Motorlari (Tam SEO ve Google Gorseller Acik)
 User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
+# Yapay Zeka Arama / Tavsiye Botlari (Metin acik, proje resimleri ve 3B kapali)
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /images/
 
 User-agent: ChatGPT-User
 Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
+Disallow: /images/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /images/
+
+# Yapay Zeka Egitim ve Toplu Veri/Resim Kazima Botlari (Resimler ve 3B kapali)
+User-agent: GPTBot
+Disallow: /images/
+
+User-agent: ClaudeBot
+Disallow: /images/
+
+User-agent: Claude-Web
+Disallow: /images/
+
+User-agent: anthropic-ai
+Disallow: /images/
 
 User-agent: Google-Extended
-Allow: /
-
-User-agent: GoogleOther
-Allow: /
+Disallow: /images/
 
 User-agent: Applebot-Extended
-Allow: /
+Disallow: /images/
 
 User-agent: Meta-ExternalAgent
-Allow: /
+Disallow: /images/
 
 User-agent: CCBot
-Allow: /
+Disallow: /images/
+
+User-agent: Bytespider
+Disallow: /images/
+
+User-agent: Amazonbot
+Disallow: /images/
+
+User-agent: Diffbot
+Disallow: /images/
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: img2dataset
+Disallow: /
 
 Sitemap: https://www.zisofa.com/sitemap.xml
 # AI Knowledge Hub: https://www.zisofa.com/llms.txt

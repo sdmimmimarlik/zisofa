@@ -4,9 +4,9 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', function () {
-  // 1. Görsel Koruma Kalkanı (Sağ tık ve sürükleme engeli)
+  // 1. Resim Koruma Kalkanı (Sağ tık, sürükleme ve kaydetme engeli)
   document.addEventListener('contextmenu', function (e) {
-    if (e.target && e.target.tagName === 'IMG') {
+    if (e.target && (e.target.tagName === 'IMG' || e.target.closest('.gallery-item') || e.target.closest('.lightbox'))) {
       e.preventDefault();
     }
   });
@@ -14,6 +14,16 @@ document.addEventListener('DOMContentLoaded', function () {
     if (e.target && e.target.tagName === 'IMG') {
       e.preventDefault();
     }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 's' || e.key === 'S')) {
+      e.preventDefault();
+    }
+  });
+  document.querySelectorAll('img').forEach(function (img) {
+    img.setAttribute('draggable', 'false');
+    img.style.webkitTouchCallout = 'none';
+    img.style.userSelect = 'none';
   });
 
   // 2. Mobil Menü
@@ -50,14 +60,25 @@ document.addEventListener('DOMContentLoaded', function () {
   // 4. Proje Galerisi Lightbox
   var galleryImgs = Array.from(document.querySelectorAll('.gallery-item img'));
   if (galleryImgs.length > 0) {
+    var htmlLangLb = (document.documentElement.lang || '').toLowerCase();
+    var pathLb = window.location.pathname || '';
+    var lbLang = (htmlLangLb.indexOf('ar') === 0 || pathLb.indexOf('/ar/') !== -1) ? 'ar'
+               : ((htmlLangLb.indexOf('en') === 0 || pathLb.indexOf('/en/') !== -1) ? 'en' : 'tr');
+    var lbLegalText = {
+      tr: '© ZISOFA · Dr. Mimar Serkan Duman (SDMIM) — 5846 s. FSEK kapsamında koruma altındadır. İzinsiz indirme, ölçülendirme ve yapay zekâ ile çoğaltma yasaktır.',
+      en: '© ZISOFA · Dr. Serkan Duman (SDMIM) — Protected by copyright (Law No. 5846). Unauthorized downloading, scaling, or AI reproduction is strictly prohibited.',
+      ar: '© ZISOFA · د. سركان دومان (SDMIM) — محمي بحقوق التأليف. يُحظر التنزيل أو استخراج القياسات أو النسخ بالذكاء الاصطناعي دون إذن.'
+    }[lbLang];
+
     var lb = document.createElement('div');
     lb.className = 'lightbox';
     lb.innerHTML =
       '<button class="lightbox-close" aria-label="Kapat">&times;</button>' +
       '<button class="lightbox-prev" aria-label="Önceki">&#8249;</button>' +
-      '<img src="" alt="Proje Görseli">' +
+      '<img src="" alt="Proje Fotoğrafı" draggable="false">' +
       '<button class="lightbox-next" aria-label="Sonraki">&#8250;</button>' +
-      '<div class="lightbox-counter"></div>';
+      '<div class="lightbox-counter"></div>' +
+      '<div class="lightbox-copyright-bar"' + (lbLang === 'ar' ? ' dir="rtl"' : '') + ' style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:min(92vw,760px);text-align:center;font-size:11px;line-height:1.4;color:rgba(255,255,255,0.72);pointer-events:none;">' + lbLegalText + '</div>';
     document.body.appendChild(lb);
 
     var lbImg = lb.querySelector('img');
