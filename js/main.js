@@ -215,4 +215,88 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
   });
+
+  // 6. Web -> SDMIM/ZISOFA WhatsApp Asistani Baglam Koprusu (TR / EN / AR)
+  (function initZisofaWhatsappBridge() {
+    var pathname = window.location.pathname || '';
+    var htmlLang = (document.documentElement.lang || '').toLowerCase();
+    var lang = (htmlLang.indexOf('ar') === 0 || pathname.indexOf('/ar/') !== -1) ? 'ar'
+             : ((htmlLang.indexOf('en') === 0 || pathname.indexOf('/en/') !== -1) ? 'en' : 'tr');
+
+    var isProjectPage = /\/(projelerimiz|en\/projects|ar\/projects)\/[^/]+\.html$/i.test(pathname);
+    var h1El = document.querySelector('h1');
+    var cleanTitle = (h1El ? h1El.textContent : document.title || '').replace(/\s+/g, ' ').trim();
+    var canonicalEl = document.querySelector('link[rel="canonical"]');
+    var pageUrl = (canonicalEl && canonicalEl.href) ? canonicalEl.href : window.location.href;
+
+    var msg;
+    if (isProjectPage && cleanTitle) {
+      if (lang === 'en') msg = 'Hello ZISOFA / SDMIM, I would like to inquire about the "' + cleanTitle + '" project.\n' + pageUrl;
+      else if (lang === 'ar') msg = 'السلام عليكم ZISOFA / SDMIM، أود الاستفسار عن مشروع "' + cleanTitle + '".\n' + pageUrl;
+      else msg = 'Merhaba ZISOFA / SDMIM, "' + cleanTitle + '" projesi hakkında bilgi ve istişare almak istiyorum.\n' + pageUrl;
+    } else {
+      if (lang === 'en') msg = 'Hello ZISOFA / SDMIM, I am reaching out from zisofa.com regarding a quiet luxury natural architecture project.\n' + pageUrl;
+      else if (lang === 'ar') msg = 'السلام عليكم ZISOFA / SDMIM، أتواصل معكم من موقع zisofa.com بخصوص مشروع عمارة طبيعية فاخرة.\n' + pageUrl;
+      else msg = 'Merhaba ZISOFA / SDMIM, zisofa.com üzerinden doğal mimarlık projesi için ulaşıyorum.\n' + pageUrl;
+    }
+
+    var waHref = 'https://wa.me/905530648444?text=' + encodeURIComponent(msg);
+
+    // 1) Mevcut bos WhatsApp baglarini sayfa baglamiyla zenginlestir
+    document.querySelectorAll('a[href*="wa.me/905530648444"], a[href*="whatsapp.com/send"]').forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      if (!/[?&]text=/i.test(href) && href.indexOf('905530648444') !== -1) {
+        a.setAttribute('href', waHref);
+      }
+    });
+
+    // 2) Proje sayfalarina ZISOFA estetiğinde WhatsApp + Ön Yatırım Çerçevesi şeridi ekle
+    if (isProjectPage && !document.querySelector('.zisofa-wa-bridge')) {
+      var footer = document.querySelector('footer');
+      if (footer && footer.parentNode) {
+        var copy = {
+          tr: {
+            eyebrow: 'ZISOFA · Doğrudan İstişare',
+            title: 'Bu Proje Ölçeğinde Bir Yapı Düşünüyor musunuz?',
+            desc: 'Proje adı hazır dolu olarak doğrudan WhatsApp asistanımızla görüşebilir veya USD bazlı ön yatırım çerçevesini inceleyebilirsiniz.',
+            waBtn: 'WhatsApp ile İstişare Başlat',
+            costBtn: 'Ön Yatırım Çerçevesi (USD) →',
+            costUrl: 'https://sdmim.com/maliyet.html?seviye=zisofa'
+          },
+          en: {
+            eyebrow: 'ZISOFA · Direct Consultation',
+            title: 'Envisioning a Residence or Retreat at This Scale?',
+            desc: 'Start a direct WhatsApp conversation with this project pre-referenced, or explore an approximate USD preliminary budget range.',
+            waBtn: 'Inquire via WhatsApp',
+            costBtn: 'Preliminary Cost (USD) →',
+            costUrl: 'https://sdmim.com/cost.html?seviye=zisofa'
+          },
+          ar: {
+            eyebrow: 'ZISOFA · استشارة مباشرة',
+            title: 'هل تفكرون في مشروع سكني أو سياحي بهذا المستوى؟',
+            desc: 'يمكنكم بدء محادثة مباشرة عبر واتساب مع الإشارة التلقائية لهذا المشروع، أو استعراض إطار التكلفة الأولية بالدولار الأمريكي.',
+            waBtn: 'استشارة عبر واتساب',
+            costBtn: 'حاسبة التكلفة (USD) ←',
+            costUrl: 'https://sdmim.com/ar-cost.html?seviye=zisofa'
+          }
+        }[lang];
+
+        var band = document.createElement('section');
+        band.className = 'zisofa-wa-bridge';
+        if (lang === 'ar') band.setAttribute('dir', 'rtl');
+        band.style.cssText = 'max-width:1120px;margin:40px auto 48px auto;padding:26px 28px;background:#f7f5f0;border:1px solid #e2ddd3;border-' + (lang === 'ar' ? 'right' : 'left') + ':3px solid #212E21;border-radius:6px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;box-sizing:border-box;';
+        band.innerHTML =
+          '<div style="max-width:600px;">' +
+            '<div style="font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#212E21;font-weight:700;margin-bottom:5px;">' + copy.eyebrow + '</div>' +
+            '<h2 style="margin:0 0 6px 0;font-size:19px;font-weight:600;color:#1b1f1b;">' + copy.title + '</h2>' +
+            '<p style="margin:0;font-size:14px;color:#4a4f4a;line-height:1.55;">' + copy.desc + '</p>' +
+          '</div>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
+            '<a href="' + waHref + '" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:11px 18px;background:#212E21;color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;border-radius:4px;">' + copy.waBtn + '</a>' +
+            '<a href="' + copy.costUrl + '" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:11px 18px;background:#fff;color:#212E21;border:1px solid #c9c3b6;text-decoration:none;font-size:13.5px;font-weight:600;border-radius:4px;">' + copy.costBtn + '</a>' +
+          '</div>';
+        footer.parentNode.insertBefore(band, footer);
+      }
+    }
+  })();
 });
