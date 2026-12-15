@@ -267,7 +267,8 @@ h1, h2, h3, h4 {
   position: relative;
   z-index: 2;
   max-width: 820px;
-  padding: 96px 0;
+  padding-top: 96px;
+  padding-bottom: 96px;
 }
 
 .hero h1 {
@@ -711,6 +712,10 @@ h1, h2, h3, h4 {
   }
   .main-nav.open { display: flex; }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .hero-content {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
 }
 
 /* SEO & UX Components: Breadcrumb, Project Meta, Author E-E-A-T Box */
