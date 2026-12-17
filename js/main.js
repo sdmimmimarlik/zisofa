@@ -26,13 +26,23 @@ document.addEventListener('DOMContentLoaded', function () {
     img.style.userSelect = 'none';
   });
 
-  // 2. Mobil Menü
+  // 2. Mobil Menü (Sayfa diline duyarlı: TR / EN / AR)
+  var htmlLangGlobal = (document.documentElement.lang || '').toLowerCase();
+  var pathGlobal = window.location.pathname || '';
+  var pageLang = (htmlLangGlobal.indexOf('ar') === 0 || pathGlobal.indexOf('/ar/') !== -1) ? 'ar'
+               : ((htmlLangGlobal.indexOf('en') === 0 || pathGlobal.indexOf('/en/') !== -1) ? 'en' : 'tr');
+  var menuLabels = {
+    tr: { open: 'Kapat', closed: 'Menü' },
+    en: { open: 'Close', closed: 'Menu' },
+    ar: { open: 'إغلاق', closed: 'القائمة' }
+  }[pageLang];
+
   var menuBtn = document.getElementById('mobileMenuBtn');
   var mainNav = document.getElementById('mainNav');
   if (menuBtn && mainNav) {
     menuBtn.addEventListener('click', function () {
       var isOpen = mainNav.classList.toggle('open');
-      menuBtn.textContent = isOpen ? 'Kapat' : 'Menü';
+      menuBtn.textContent = isOpen ? menuLabels.open : menuLabels.closed;
       menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
   }
@@ -70,13 +80,19 @@ document.addEventListener('DOMContentLoaded', function () {
       ar: '© ZISOFA · د. سركان دومان (SDMIM) — محمي بحقوق التأليف. يُحظر التنزيل أو استخراج القياسات أو النسخ بالذكاء الاصطناعي دون إذن.'
     }[lbLang];
 
+    var lbUi = {
+      tr: { close: 'Kapat', prev: 'Önceki', next: 'Sonraki', alt: 'Proje Fotoğrafı' },
+      en: { close: 'Close', prev: 'Previous', next: 'Next', alt: 'Project Photograph' },
+      ar: { close: 'إغلاق', prev: 'السابق', next: 'التالي', alt: 'صورة المشروع' }
+    }[lbLang];
+
     var lb = document.createElement('div');
     lb.className = 'lightbox';
     lb.innerHTML =
-      '<button class="lightbox-close" aria-label="Kapat">&times;</button>' +
-      '<button class="lightbox-prev" aria-label="Önceki">&#8249;</button>' +
-      '<img src="" alt="Proje Fotoğrafı" draggable="false">' +
-      '<button class="lightbox-next" aria-label="Sonraki">&#8250;</button>' +
+      '<button class="lightbox-close" aria-label="' + lbUi.close + '">&times;</button>' +
+      '<button class="lightbox-prev" aria-label="' + lbUi.prev + '">&#8249;</button>' +
+      '<img src="" alt="' + lbUi.alt + '" draggable="false">' +
+      '<button class="lightbox-next" aria-label="' + lbUi.next + '">&#8250;</button>' +
       '<div class="lightbox-counter"></div>' +
       '<div class="lightbox-copyright-bar"' + (lbLang === 'ar' ? ' dir="rtl"' : '') + ' style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:min(92vw,760px);text-align:center;font-size:11px;line-height:1.4;color:rgba(255,255,255,0.72);pointer-events:none;">' + lbLegalText + '</div>';
     document.body.appendChild(lb);
